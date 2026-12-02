@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://paolocattani.github.io/il-calzolaio-del-centro/sitemap.xml
